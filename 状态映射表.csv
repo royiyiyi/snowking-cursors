@@ -1,0 +1,18 @@
+﻿序号,文件名,中文状态,Win11 设置角色,注册表键,参考包短名,热点(256基准),.cur大小,Windows加载验证
+1,normal_select.cur,正常选择,Normal select,Arrow,pointer.cur,"14,14",41286,通过
+2,help_select.cur,帮助选择,Help select,Help,help.cur,"18,18",62821,通过
+3,working_in_background.cur,后台运行,Working in background,AppStarting,working.cur,"128,108",45874,通过
+4,busy.cur,忙碌,Busy,Wait,busy.cur,"128,108",35472,通过
+5,precision_select.cur,精确选择,Precision select,Crosshair,precision.cur,"128,108",46810,通过
+6,text_select.cur,文本选择,Text select,IBeam,beam.cur,"54,40",39659,通过
+7,handwriting.cur,手写,Pen,NWPen,handwriting.cur,"22,22",51316,通过
+8,unavailable.cur,不可用,Unavailable,No,unavailable.cur,"128,108",34882,通过
+9,vertical_resize.cur,垂直调整,Vertical resize,SizeNS,vert.cur,"128,108",40401,通过
+10,horizontal_resize.cur,水平调整,Horizontal resize,SizeWE,horz.cur,"128,108",54623,通过
+11,diagonal_resize_nwse.cur,斜向调整1,Diagonal resize 1,SizeNWSE,dgn1.cur,"128,108",53455,通过
+12,diagonal_resize_nesw.cur,斜向调整2,Diagonal resize 2,SizeNESW,dgn2.cur,"128,108",39538,通过
+13,move.cur,移动,Move,SizeAll,move.cur,"128,108",39927,通过
+14,alternate_select.cur,候选选择,Alternative select,UpArrow,alternate.cur,"18,18",43272,通过
+15,link_select.cur,链接选择,Link select,Hand,link.cur,"18,18",56195,通过
+16,location_select.cur,位置选择,Location select,Pin,pin.cur,"18,18",49766,通过
+17,person_select.cur,个人选择,Person select,Person,person.cur,"128,108",43610,通过

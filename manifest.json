@@ -1,0 +1,276 @@
+{
+  "theme": "雪王鼠标光标套装 / SnowKing Cursors",
+  "platform": "Windows 10 / 11",
+  "asset_type": ".cur 静态光标（可安装）",
+  "master_resolution": "256x256",
+  "static_cur_sizes": [
+    32,
+    48,
+    64,
+    128,
+    256
+  ],
+  "encoding": "PNG 帧；每档热点按 256 基准等比缩放",
+  "state_count": 17,
+  "animated_suggested": [
+    "working_in_background.cur",
+    "busy.cur"
+  ],
+  "states": [
+    {
+      "id": 1,
+      "file": "normal_select.cur",
+      "master": "normal_select.png",
+      "name_zh": "正常选择",
+      "windows_role": "Normal select",
+      "registry_key": "Arrow",
+      "legacy_short_name": "pointer.cur",
+      "hotspot_256": [
+        14,
+        14
+      ],
+      "animated_suggested": false,
+      "cur_bytes": 41286
+    },
+    {
+      "id": 2,
+      "file": "help_select.cur",
+      "master": "help_select.png",
+      "name_zh": "帮助选择",
+      "windows_role": "Help select",
+      "registry_key": "Help",
+      "legacy_short_name": "help.cur",
+      "hotspot_256": [
+        18,
+        18
+      ],
+      "animated_suggested": false,
+      "cur_bytes": 62821
+    },
+    {
+      "id": 3,
+      "file": "working_in_background.cur",
+      "master": "working_in_background.png",
+      "name_zh": "后台运行",
+      "windows_role": "Working in background",
+      "registry_key": "AppStarting",
+      "legacy_short_name": "working.cur",
+      "hotspot_256": [
+        128,
+        108
+      ],
+      "animated_suggested": true,
+      "cur_bytes": 45874
+    },
+    {
+      "id": 4,
+      "file": "busy.cur",
+      "master": "busy.png",
+      "name_zh": "忙碌",
+      "windows_role": "Busy",
+      "registry_key": "Wait",
+      "legacy_short_name": "busy.cur",
+      "hotspot_256": [
+        128,
+        108
+      ],
+      "animated_suggested": true,
+      "cur_bytes": 35472
+    },
+    {
+      "id": 5,
+      "file": "precision_select.cur",
+      "master": "precision_select.png",
+      "name_zh": "精确选择",
+      "windows_role": "Precision select",
+      "registry_key": "Crosshair",
+      "legacy_short_name": "precision.cur",
+      "hotspot_256": [
+        128,
+        108
+      ],
+      "animated_suggested": false,
+      "cur_bytes": 46810
+    },
+    {
+      "id": 6,
+      "file": "text_select.cur",
+      "master": "text_select.png",
+      "name_zh": "文本选择",
+      "windows_role": "Text select",
+      "registry_key": "IBeam",
+      "legacy_short_name": "beam.cur",
+      "hotspot_256": [
+        54,
+        40
+      ],
+      "animated_suggested": false,
+      "cur_bytes": 39659
+    },
+    {
+      "id": 7,
+      "file": "handwriting.cur",
+      "master": "handwriting.png",
+      "name_zh": "手写",
+      "windows_role": "Pen",
+      "registry_key": "NWPen",
+      "legacy_short_name": "handwriting.cur",
+      "hotspot_256": [
+        22,
+        22
+      ],
+      "animated_suggested": false,
+      "cur_bytes": 51316
+    },
+    {
+      "id": 8,
+      "file": "unavailable.cur",
+      "master": "unavailable.png",
+      "name_zh": "不可用",
+      "windows_role": "Unavailable",
+      "registry_key": "No",
+      "legacy_short_name": "unavailable.cur",
+      "hotspot_256": [
+        128,
+        108
+      ],
+      "animated_suggested": false,
+      "cur_bytes": 34882
+    },
+    {
+      "id": 9,
+      "file": "vertical_resize.cur",
+      "master": "vertical_resize.png",
+      "name_zh": "垂直调整",
+      "windows_role": "Vertical resize",
+      "registry_key": "SizeNS",
+      "legacy_short_name": "vert.cur",
+      "hotspot_256": [
+        128,
+        108
+      ],
+      "animated_suggested": false,
+      "cur_bytes": 40401
+    },
+    {
+      "id": 10,
+      "file": "horizontal_resize.cur",
+      "master": "horizontal_resize.png",
+      "name_zh": "水平调整",
+      "windows_role": "Horizontal resize",
+      "registry_key": "SizeWE",
+      "legacy_short_name": "horz.cur",
+      "hotspot_256": [
+        128,
+        108
+      ],
+      "animated_suggested": false,
+      "cur_bytes": 54623
+    },
+    {
+      "id": 11,
+      "file": "diagonal_resize_nwse.cur",
+      "master": "diagonal_resize_nwse.png",
+      "name_zh": "斜向调整1",
+      "windows_role": "Diagonal resize 1",
+      "registry_key": "SizeNWSE",
+      "legacy_short_name": "dgn1.cur",
+      "hotspot_256": [
+        128,
+        108
+      ],
+      "animated_suggested": false,
+      "cur_bytes": 53455
+    },
+    {
+      "id": 12,
+      "file": "diagonal_resize_nesw.cur",
+      "master": "diagonal_resize_nesw.png",
+      "name_zh": "斜向调整2",
+      "windows_role": "Diagonal resize 2",
+      "registry_key": "SizeNESW",
+      "legacy_short_name": "dgn2.cur",
+      "hotspot_256": [
+        128,
+        108
+      ],
+      "animated_suggested": false,
+      "cur_bytes": 39538
+    },
+    {
+      "id": 13,
+      "file": "move.cur",
+      "master": "move.png",
+      "name_zh": "移动",
+      "windows_role": "Move",
+      "registry_key": "SizeAll",
+      "legacy_short_name": "move.cur",
+      "hotspot_256": [
+        128,
+        108
+      ],
+      "animated_suggested": false,
+      "cur_bytes": 39927
+    },
+    {
+      "id": 14,
+      "file": "alternate_select.cur",
+      "master": "alternate_select.png",
+      "name_zh": "候选选择",
+      "windows_role": "Alternative select",
+      "registry_key": "UpArrow",
+      "legacy_short_name": "alternate.cur",
+      "hotspot_256": [
+        18,
+        18
+      ],
+      "animated_suggested": false,
+      "cur_bytes": 43272
+    },
+    {
+      "id": 15,
+      "file": "link_select.cur",
+      "master": "link_select.png",
+      "name_zh": "链接选择",
+      "windows_role": "Link select",
+      "registry_key": "Hand",
+      "legacy_short_name": "link.cur",
+      "hotspot_256": [
+        18,
+        18
+      ],
+      "animated_suggested": false,
+      "cur_bytes": 56195
+    },
+    {
+      "id": 16,
+      "file": "location_select.cur",
+      "master": "location_select.png",
+      "name_zh": "位置选择",
+      "windows_role": "Location select",
+      "registry_key": "Pin",
+      "legacy_short_name": "pin.cur",
+      "hotspot_256": [
+        18,
+        18
+      ],
+      "animated_suggested": false,
+      "cur_bytes": 49766
+    },
+    {
+      "id": 17,
+      "file": "person_select.cur",
+      "master": "person_select.png",
+      "name_zh": "个人选择",
+      "windows_role": "Person select",
+      "registry_key": "Person",
+      "legacy_short_name": "person.cur",
+      "hotspot_256": [
+        128,
+        108
+      ],
+      "animated_suggested": false,
+      "cur_bytes": 43610
+    }
+  ]
+}
